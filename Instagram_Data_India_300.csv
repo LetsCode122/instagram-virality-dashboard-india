@@ -1,0 +1,301 @@
+Post_ID,Category,Post_Type,Likes,Comments,Shares,Reach,Age_Group,Gender,State,City,Language,Hashtags,Caption_Length,Post_Day,Follower_Count,Is_Viral,Post_Date,Engagement Rate
+1001,Finance,Reel,1985,268,696,46636,19–25,Male,Karnataka,Bengaluru,Hindi,#savings #moneymatters,77,Friday,98521,No,2024-08-04,0.06323441118449266
+1002,Fashion,Reel,8411,1152,2856,134047,19–25,Male,Uttar Pradesh,Lucknow,Tamil,#streetstyle #desi,63,Tuesday,188627,Yes,2024-08-17,0.09264660902519266
+1003,Fitness,Post,904,109,207,17094,13–18,Male,Gujarat,Surat,English,#workout #gymmotivation,46,Monday,84556,No,2024-02-17,0.07137007137007137
+1004,Travel,Reel,2002,341,602,26223,19–25,Female,Maharashtra,Nagpur,Hindi,#wanderlust #desitravel,51,Monday,42411,Yes,2024-10-09,0.11230599092399801
+1005,Travel,Reel,2134,473,628,38402,26–35,Female,Madhya Pradesh,Bhopal,Tamil,#wanderlust #travelindia,60,Sunday,52752,Yes,2024-05-28,0.08424040414561741
+1006,Music,Carousel,1043,179,340,19062,26–35,Female,Telangana,Hyderabad,Hindi,#indie #newmusic,82,Wednesday,51001,Yes,2024-06-30,0.08194313293463436
+1007,Food,Reel,3050,387,730,63100,36–45,Male,Madhya Pradesh,Bhopal,Hindi,#streetfood #desifood,25,Thursday,119793,No,2024-07-13,0.06603803486529318
+1008,Travel,Carousel,3081,430,839,48657,26–35,Male,West Bengal,Kolkata,English,#wanderlust #incredibleindia,50,Thursday,113900,Yes,2024-05-17,0.08940131944016277
+1009,Fashion,Carousel,1532,310,441,23613,19–25,Female,Tamil Nadu,Coimbatore,Hindi,#desi #style,28,Wednesday,55471,Yes,2024-03-12,0.09668402998348367
+1010,Food,Reel,2140,238,418,31020,19–25,Female,Madhya Pradesh,Indore,Hindi,#streetfood #foodporn,68,Monday,48720,Yes,2024-01-25,0.09013539651837524
+1011,Meme,Reel,3439,415,1062,35979,19–25,Female,Madhya Pradesh,Bhopal,Hindi,#lol #desimemes,69,Friday,44199,Yes,2024-05-08,0.1366352594569054
+1012,Music,Carousel,989,142,133,12762,13–18,Male,Uttar Pradesh,Kanpur,Tamil,#indie #music,75,Wednesday,37654,Yes,2024-08-10,0.09904403698479862
+1013,Food,Reel,2803,419,439,50994,26–35,Female,Uttar Pradesh,Lucknow,Hindi,#foodie #delicious,78,Sunday,90851,No,2024-11-23,0.07179275993254108
+1014,Fitness,Reel,587,97,158,9860,19–25,Male,Uttar Pradesh,Lucknow,Hindi,#health #fitness,50,Monday,15186,Yes,2024-07-04,0.08539553752535498
+1015,Music,Post,1341,167,452,18256,19–25,Male,Tamil Nadu,Chennai,English,#bollywood #music,47,Sunday,64099,Yes,2024-09-29,0.10736196319018405
+1016,Meme,Reel,3862,466,685,35920,19–25,Male,Telangana,Hyderabad,Gujarati,#lol #relatable,59,Saturday,45021,Yes,2024-06-08,0.13956013363028955
+1017,Tech,Post,804,129,243,19130,19–25,Female,Delhi,Delhi,English,#ai #tech,50,Friday,77516,No,2024-10-10,0.061474124411918456
+1018,Food,Reel,3066,411,826,53777,13–18,Male,Tamil Nadu,Chennai,Bengali,#delicious #foodie,51,Friday,87349,No,2024-05-01,0.08001562006062071
+1019,Travel,Reel,2989,530,589,39428,19–25,Female,Tamil Nadu,Coimbatore,Telugu,#travelindia #wanderlust,61,Monday,59538,Yes,2024-12-03,0.1041899157958811
+1020,Tech,Reel,1755,209,570,45746,19–25,Male,Delhi,Delhi,Hindi,#ai #tech,54,Tuesday,85351,No,2024-04-08,0.0553928212302715
+1021,Food,Reel,3200,544,1020,56698,19–25,Female,Rajasthan,Jaipur,Bengali,#foodie #foodporn,59,Sunday,75821,Yes,2024-10-08,0.08402412783519701
+1022,Fashion,Post,2994,527,726,42924,19–25,Male,Delhi,Delhi,English,#desi #streetstyle,41,Tuesday,145174,Yes,2024-07-24,0.09894231665268848
+1023,Music,Reel,4943,914,1677,83672,13–18,Female,Telangana,Hyderabad,English,#reelsmusic #bollywood,46,Tuesday,103996,Yes,2024-04-07,0.09004206903145616
+1024,Travel,Carousel,915,130,170,12196,19–25,Male,West Bengal,Kolkata,English,#desitravel #travelindia,62,Monday,28842,Yes,2024-09-17,0.09962282715644473
+1025,Fashion,Reel,2234,343,315,29195,19–25,Male,Gujarat,Ahmedabad,Gujarati,#streetstyle #style,36,Friday,45708,Yes,2024-10-31,0.09905805788662442
+1026,Fashion,Reel,1067,159,297,18737,26–35,Female,Telangana,Hyderabad,Hindi,#fashiontrend #style,66,Wednesday,27875,Yes,2024-07-21,0.08128302289587447
+1027,Fashion,Reel,4882,561,1099,67975,19–25,Male,Maharashtra,Pune,Hindi,#streetstyle #ootd,60,Monday,100023,Yes,2024-10-02,0.09624126517101876
+1028,Food,Reel,2699,345,566,48576,36–45,Male,Tamil Nadu,Coimbatore,English,#foodporn #delicious,62,Friday,87189,No,2024-11-30,0.07431653491436101
+1029,Fitness,Post,745,139,113,10989,19–25,Male,Karnataka,Mysuru,English,#fitness #workout,42,Wednesday,40749,Yes,2024-05-24,0.09072709072709073
+1030,Fitness,Post,2057,289,637,35618,19–25,Female,Uttar Pradesh,Kanpur,English,#fitness #fitindia,43,Saturday,119758,Yes,2024-08-04,0.08374978943230951
+1031,Meme,Reel,6363,952,957,60653,19–25,Male,Telangana,Hyderabad,Tamil,#lol #desimemes,67,Friday,69824,Yes,2024-01-05,0.13638237185299984
+1032,Fashion,Carousel,1757,207,575,30555,26–35,Male,Uttar Pradesh,Lucknow,Telugu,#streetstyle #style,42,Thursday,62392,Yes,2024-03-06,0.08309605629193258
+1033,Fashion,Reel,1282,285,399,26610,36–45,Male,West Bengal,Kolkata,Hindi,#ootd #fashiontrend,65,Sunday,38463,No,2024-10-13,0.07388199924840286
+1034,Music,Reel,3997,525,618,63647,26–35,Male,Tamil Nadu,Chennai,Gujarati,#newmusic #bollywood,32,Monday,97143,No,2024-04-01,0.08075793046019451
+1035,Meme,Reel,5210,614,1260,61147,36–45,Male,Telangana,Hyderabad,Telugu,#meme #desimemes,60,Sunday,83154,Yes,2024-01-20,0.115851963301552
+1036,Meme,Reel,5176,886,799,56341,26–35,Female,West Bengal,Howrah,Telugu,#relatable #lol,63,Monday,75729,Yes,2024-12-03,0.12177632629878773
+1037,Food,Reel,984,181,97,17397,26–35,Female,West Bengal,Howrah,Hindi,#desifood #delicious,62,Monday,31997,No,2024-02-29,0.07254124274300167
+1038,Music,Reel,7074,1271,1022,91072,19–25,Female,Maharashtra,Mumbai,Hindi,#indie #reelsmusic,72,Thursday,99611,Yes,2024-11-06,0.10285268798313423
+1039,Music,Reel,2569,287,631,42979,26–35,Male,Telangana,Hyderabad,Tamil,#music #newmusic,51,Wednesday,60526,No,2024-08-08,0.08113264617603946
+1040,Fashion,Post,4225,533,1697,65586,19–25,Female,Delhi,Delhi,Hindi,#desi #fashiontrend,30,Thursday,293254,Yes,2024-12-22,0.09842039459640776
+1041,Travel,Reel,3545,440,647,43988,19–25,Female,Karnataka,Mysuru,Hindi,#wanderlust #incredibleindia,38,Wednesday,55096,Yes,2024-04-17,0.10530144584886787
+1042,Tech,Reel,955,162,190,26029,26–35,Female,Rajasthan,Udaipur,Hindi,#geek #coding,45,Sunday,47182,No,2024-03-27,0.050213223712013526
+1043,Finance,Reel,316,37,89,10608,26–35,Female,Delhi,Delhi,Hindi,#investing #savings,67,Tuesday,21696,No,2024-01-13,0.041666666666666664
+1044,Fashion,Carousel,2063,298,703,41419,26–35,Male,Rajasthan,Udaipur,Bengali,#streetstyle #style,49,Saturday,99011,No,2024-12-22,0.07397571162992829
+1045,Travel,Reel,11743,1949,1113,158018,13–18,Male,Delhi,Delhi,English,#roadtrip #desitravel,68,Monday,210928,Yes,2024-10-12,0.09369185788960752
+1046,Food,Post,3922,742,913,72059,19–25,Female,Uttar Pradesh,Kanpur,Gujarati,#foodporn #desifood,47,Sunday,261265,No,2024-10-07,0.0773949125022551
+1047,Tech,Reel,1823,285,411,55531,26–35,Female,Telangana,Hyderabad,Telugu,#ai #coding,54,Saturday,95443,No,2024-05-02,0.045362050026111544
+1048,Travel,Reel,3339,372,770,39603,19–25,Female,West Bengal,Howrah,Bengali,#wanderlust #travelindia,33,Tuesday,62847,Yes,2024-04-28,0.11314799383885059
+1049,Travel,Reel,8884,1084,1897,107072,19–25,Female,Gujarat,Surat,Hindi,#desitravel #wanderlust,55,Tuesday,173644,Yes,2024-08-03,0.11081328451882845
+1050,Travel,Post,1568,238,177,23238,36–45,Male,Madhya Pradesh,Indore,Hindi,#incredibleindia #roadtrip,49,Sunday,82407,No,2024-07-18,0.08533436612445133
+1051,Meme,Carousel,9371,1267,1207,81317,19–25,Male,Rajasthan,Jaipur,English,#desimemes #meme,25,Thursday,189398,Yes,2024-06-21,0.1456644981984087
+1052,Finance,Post,553,58,102,16233,26–35,Female,Karnataka,Bengaluru,Bengali,#savings #moneymatters,47,Monday,86560,No,2024-11-25,0.043922873159613136
+1053,Tech,Carousel,871,165,135,17548,19–25,Female,Gujarat,Surat,English,#ai #geek,44,Sunday,51347,No,2024-07-13,0.06673125142466378
+1054,Travel,Carousel,4089,731,542,53171,19–25,Male,Rajasthan,Jaipur,Tamil,#wanderlust #incredibleindia,46,Tuesday,119099,Yes,2024-11-28,0.10084444528032198
+1055,Fashion,Carousel,1900,393,418,28130,13–18,Male,Tamil Nadu,Chennai,Telugu,#streetstyle #style,46,Tuesday,72219,Yes,2024-03-05,0.09637397795947387
+1056,Tech,Reel,1257,270,362,38462,36–45,Female,Telangana,Hyderabad,English,#geek #tech,67,Sunday,64176,No,2024-03-24,0.04911341063907233
+1057,Music,Reel,7379,841,2197,105859,13–18,Female,Madhya Pradesh,Indore,Hindi,#newmusic #music,50,Friday,160057,Yes,2024-12-19,0.09840448143284936
+1058,Meme,Reel,6608,988,1277,73646,26–35,Female,Madhya Pradesh,Bhopal,Telugu,#lol #meme,63,Wednesday,88831,Yes,2024-09-29,0.12048176411481955
+1059,Tech,Reel,1032,181,130,18972,19–25,Female,Maharashtra,Pune,Telugu,#tech #coding,66,Wednesday,39990,No,2024-11-21,0.07078853046594982
+1060,Music,Reel,3134,622,621,43613,19–25,Male,Uttar Pradesh,Kanpur,Hindi,#reelsmusic #bollywood,44,Thursday,72595,Yes,2024-08-11,0.10035998440831861
+1061,Meme,Reel,3687,432,846,36230,19–25,Male,Delhi,Delhi,Bengali,#relatable #desimemes,46,Friday,44564,Yes,2024-11-08,0.1370411261385592
+1062,Finance,Reel,1474,331,420,38599,19–25,Female,Karnataka,Mysuru,English,#finlit #savings,58,Wednesday,84709,No,2024-11-01,0.057643980414000366
+1063,Meme,Reel,2144,333,321,22138,13–18,Male,Delhi,Delhi,Tamil,#desimemes #relatable,51,Saturday,30673,Yes,2024-08-31,0.12638901436444122
+1064,Finance,Reel,1690,292,612,57785,26–35,Male,Telangana,Hyderabad,Hindi,#investing #finlit,39,Saturday,122344,No,2024-10-24,0.0448905425283378
+1065,Travel,Reel,5009,669,628,58616,19–25,Female,West Bengal,Howrah,English,#incredibleindia #travelindia,77,Monday,88754,Yes,2024-04-08,0.1075815477002866
+1066,Travel,Post,1813,325,605,31861,36–45,Male,Tamil Nadu,Chennai,Tamil,#incredibleindia #roadtrip,55,Monday,110645,Yes,2024-04-09,0.08609271523178808
+1067,Travel,Reel,4521,780,995,56094,19–25,Male,Telangana,Hyderabad,Gujarati,#roadtrip #incredibleindia,69,Saturday,74213,Yes,2024-03-05,0.11224016828894356
+1068,Finance,Post,1145,154,358,25137,13–18,Male,Madhya Pradesh,Indore,Hindi,#mutualfunds #finlit,42,Tuesday,123425,No,2024-01-27,0.06591876516688547
+1069,Food,Carousel,410,76,30,6780,13–18,Male,Gujarat,Surat,English,#foodie #streetfood,57,Tuesday,20448,No,2024-10-15,0.07610619469026549
+1070,Music,Reel,5548,673,1150,70367,19–25,Female,Madhya Pradesh,Bhopal,Tamil,#bollywood #reelsmusic,46,Thursday,89774,Yes,2024-06-01,0.10475080648599486
+1071,Meme,Carousel,2158,244,303,19199,19–25,Male,Madhya Pradesh,Bhopal,Gujarati,#relatable #lol,47,Wednesday,33118,Yes,2024-12-04,0.1408927548309808
+1072,Fashion,Reel,1318,183,350,19605,19–25,Male,Maharashtra,Pune,Hindi,#streetstyle #desi,73,Wednesday,26163,Yes,2024-01-17,0.09441469013006885
+1073,Food,Post,895,111,242,18426,26–35,Female,Delhi,Delhi,Bengali,#desifood #streetfood,64,Thursday,73360,No,2024-02-28,0.06773038098339303
+1074,Fitness,Reel,2524,357,518,49587,36–45,Male,Delhi,Delhi,English,#gymmotivation #fitindia,38,Thursday,78603,No,2024-03-04,0.06854619154213806
+1075,Tech,Reel,2361,453,430,44596,19–25,Female,Uttar Pradesh,Kanpur,Hindi,#geek #tech,56,Thursday,89267,No,2024-06-14,0.07274194995066822
+1076,Fitness,Reel,9967,1219,3689,177609,19–25,Male,Telangana,Hyderabad,Tamil,#workout #health,69,Friday,251814,Yes,2024-11-29,0.08375138647253236
+1077,Tech,Reel,1780,215,661,66125,36–45,Female,Rajasthan,Jaipur,Hindi,#coding #ai,65,Wednesday,107713,No,2024-12-09,0.040166351606805296
+1078,Fashion,Reel,5252,697,737,75064,19–25,Female,Telangana,Hyderabad,Telugu,#streetstyle #ootd,24,Thursday,138006,No,2024-02-15,0.0890706597037195
+1079,Travel,Reel,9483,1782,904,130651,36–45,Female,Uttar Pradesh,Lucknow,Hindi,#roadtrip #desitravel,34,Thursday,180126,Yes,2024-01-28,0.09314126948894383
+1080,Food,Reel,817,116,196,15702,26–35,Female,Maharashtra,Mumbai,English,#streetfood #delicious,54,Thursday,26317,No,2024-12-23,0.0719016685772513
+1081,Tech,Reel,675,103,220,19262,26–35,Male,Karnataka,Mysuru,Hindi,#geek #coding,40,Monday,33433,No,2024-04-25,0.0518118575433496
+1082,Music,Carousel,1917,233,674,29705,19–25,Male,Karnataka,Mysuru,Gujarati,#indie #reelsmusic,62,Thursday,70431,Yes,2024-09-04,0.09506817034169332
+1083,Music,Reel,2189,339,687,32328,19–25,Female,Tamil Nadu,Chennai,Bengali,#indie #bollywood,39,Wednesday,53201,Yes,2024-09-16,0.09944939371442713
+1084,Travel,Reel,11603,2146,1108,171759,26–35,Female,Karnataka,Mysuru,Hindi,#incredibleindia #roadtrip,58,Friday,237716,No,2024-10-05,0.08649910630592865
+1085,Travel,Carousel,1770,247,596,28078,26–35,Male,Madhya Pradesh,Indore,English,#desitravel #wanderlust,66,Wednesday,68364,Yes,2024-08-30,0.09306218391623335
+1086,Meme,Post,1530,281,317,16705,19–25,Male,Rajasthan,Jaipur,English,#lol #funny,75,Sunday,62004,Yes,2024-02-21,0.12738700987728224
+1087,Music,Reel,5405,903,1808,70337,19–25,Female,Maharashtra,Nagpur,English,#newmusic #music,71,Thursday,103355,Yes,2024-05-15,0.11538734947467194
+1088,Travel,Post,480,75,181,8538,26–35,Female,Uttar Pradesh,Kanpur,Gujarati,#desitravel #wanderlust,33,Friday,27893,Yes,2024-02-05,0.08620285781213399
+1089,Food,Post,793,118,122,11062,19–25,Male,Delhi,Delhi,Gujarati,#foodie #foodporn,68,Tuesday,49615,Yes,2024-12-21,0.09338275176279154
+1090,Travel,Reel,4056,504,1116,50405,19–25,Male,Telangana,Hyderabad,Hindi,#travelindia #roadtrip,63,Friday,76605,Yes,2024-07-29,0.11260787620275767
+1091,Fitness,Post,587,124,124,9316,19–25,Male,Madhya Pradesh,Indore,Hindi,#workout #health,83,Friday,43244,Yes,2024-03-14,0.08963074280807214
+1092,Food,Reel,1109,163,365,20026,19–25,Male,Rajasthan,Udaipur,Hindi,#streetfood #foodie,47,Thursday,31598,Yes,2024-06-25,0.08174373314690901
+1093,Music,Reel,2471,399,836,45562,36–45,Female,Rajasthan,Udaipur,English,#bollywood #reelsmusic,54,Monday,75290,Yes,2024-05-01,0.08133971291866028
+1094,Travel,Reel,3399,512,396,40064,19–25,Female,Maharashtra,Nagpur,Hindi,#wanderlust #roadtrip,40,Friday,51737,Yes,2024-09-11,0.10750299520766773
+1095,Meme,Carousel,1130,177,312,13876,26–35,Male,Madhya Pradesh,Indore,English,#relatable #funny,63,Saturday,26859,Yes,2024-12-03,0.11667627558374172
+1096,Finance,Reel,517,90,140,13283,13–18,Male,Telangana,Hyderabad,English,#finlit #investing,41,Monday,27542,No,2024-05-31,0.05623729579161334
+1097,Travel,Reel,3169,404,952,44478,19–25,Female,Uttar Pradesh,Kanpur,Telugu,#incredibleindia #desitravel,55,Sunday,70287,Yes,2024-05-31,0.10173568955438644
+1098,Meme,Reel,10853,1728,1624,105873,13–18,Male,Karnataka,Bengaluru,Bengali,#desimemes #funny,38,Monday,133756,Yes,2024-07-21,0.13417018503301126
+1099,Fashion,Reel,763,145,78,10081,19–25,Female,Madhya Pradesh,Indore,Telugu,#fashiontrend #ootd,51,Saturday,16597,Yes,2024-04-29,0.09780775716694773
+1100,Tech,Reel,1550,292,264,46360,36–45,Female,Madhya Pradesh,Bhopal,Hindi,#coding #ai,52,Saturday,91371,No,2024-07-28,0.04542709232096635
+1101,Fashion,Reel,3346,679,936,56668,13–18,Female,Delhi,Delhi,English,#streetstyle #style,48,Thursday,89550,Yes,2024-08-20,0.08754499894120138
+1102,Travel,Carousel,2951,571,642,44132,26–35,Female,Madhya Pradesh,Bhopal,Bengali,#wanderlust #desitravel,50,Friday,87017,Yes,2024-07-27,0.09435330372518808
+1103,Music,Reel,736,111,119,12776,26–35,Male,Rajasthan,Udaipur,Gujarati,#indie #music,49,Saturday,21528,No,2024-07-07,0.0756105197244834
+1104,Fitness,Carousel,2133,335,247,30460,19–25,Female,Telangana,Hyderabad,Gujarati,#health #fitness,21,Saturday,88979,No,2024-04-18,0.0891332895600788
+1105,Finance,Reel,678,107,128,16109,13–18,Female,Tamil Nadu,Chennai,Telugu,#investing #moneymatters,48,Sunday,30117,No,2024-10-10,0.05667639207896207
+1106,Food,Reel,2333,448,614,50151,26–35,Female,Karnataka,Bengaluru,English,#streetfood #desifood,42,Friday,81562,No,2024-05-08,0.06769555941058004
+1107,Meme,Reel,5240,1027,1206,61061,26–35,Male,Maharashtra,Pune,Telugu,#relatable #funny,60,Monday,76339,Yes,2024-03-30,0.12238581091040107
+1108,Travel,Reel,2841,542,769,40398,19–25,Male,Delhi,Delhi,Hindi,#incredibleindia #wanderlust,60,Thursday,62197,Yes,2024-09-14,0.1027773652160998
+1109,Food,Reel,4161,630,1259,83957,26–35,Female,Rajasthan,Jaipur,English,#foodporn #desifood,83,Thursday,123224,No,2024-12-17,0.07206069773812786
+1110,Fashion,Post,525,94,162,7951,19–25,Male,West Bengal,Kolkata,English,#fashiontrend #streetstyle,54,Thursday,25153,Yes,2024-11-01,0.09822663815872218
+1111,Fitness,Reel,10262,1966,1374,192810,26–35,Male,Delhi,Delhi,Hindi,#workout #health,65,Wednesday,317251,No,2024-08-20,0.07054613349929983
+1112,Tech,Post,568,104,125,10722,19–25,Female,Telangana,Hyderabad,Gujarati,#coding #tech,75,Monday,45511,No,2024-02-13,0.07433314680096997
+1113,Fashion,Reel,1560,227,325,26318,26–35,Male,Uttar Pradesh,Lucknow,Hindi,#streetstyle #fashiontrend,71,Saturday,40385,No,2024-03-03,0.08024925906223877
+1114,Tech,Carousel,585,115,101,20057,36–45,Female,Maharashtra,Pune,Hindi,#ai #tech,30,Friday,66515,No,2024-09-16,0.039936181881637334
+1115,Food,Post,417,68,126,7339,19–25,Male,West Bengal,Howrah,English,#delicious #streetfood,80,Sunday,33725,Yes,2024-08-07,0.08325384929826952
+1116,Meme,Carousel,2521,337,345,30077,26–35,Male,Madhya Pradesh,Indore,English,#funny #lol,54,Wednesday,63104,Yes,2024-06-28,0.10649333377663996
+1117,Fashion,Carousel,5896,1332,1669,94998,19–25,Female,Delhi,Delhi,Tamil,#ootd #streetstyle,38,Saturday,221765,Yes,2024-09-28,0.09365460325480536
+1118,Food,Reel,11983,2512,3090,206714,19–25,Female,Telangana,Hyderabad,Tamil,#desifood #foodie,54,Monday,342496,Yes,2024-03-20,0.08506922608047834
+1119,Food,Reel,1508,173,372,29399,26–35,Female,Rajasthan,Udaipur,Hindi,#foodporn #desifood,46,Wednesday,51834,No,2024-04-20,0.06983230722133406
+1120,Meme,Reel,5242,879,1261,60643,19–25,Female,Madhya Pradesh,Indore,Hindi,#funny #meme,71,Tuesday,62756,Yes,2024-07-21,0.12172880629256468
+1121,Music,Reel,2625,381,511,37836,19–25,Male,Karnataka,Mysuru,English,#music #reelsmusic,43,Thursday,59539,Yes,2024-08-08,0.09295380061317264
+1122,Food,Reel,4167,557,1658,86705,26–35,Female,Delhi,Delhi,Bengali,#foodie #foodporn,38,Monday,128207,No,2024-08-23,0.07360590508044519
+1123,Music,Carousel,1345,196,483,21559,19–25,Female,Gujarat,Surat,English,#music #indie,65,Tuesday,53385,Yes,2024-11-12,0.09388190546871376
+1124,Tech,Post,1247,156,260,26328,19–25,Female,Delhi,Delhi,Hindi,#coding #tech,72,Thursday,112036,No,2024-06-07,0.06316469158310543
+1125,Meme,Reel,7370,1472,1492,84970,26–35,Male,Uttar Pradesh,Lucknow,Hindi,#relatable #funny,36,Wednesday,104387,Yes,2024-11-26,0.12161939508061669
+1126,Meme,Reel,4632,619,1022,49600,13–18,Male,Karnataka,Bengaluru,Tamil,#meme #relatable,33,Sunday,53442,Yes,2024-11-17,0.12647177419354838
+1127,Tech,Post,246,51,58,8970,26–35,Female,Madhya Pradesh,Indore,Bengali,#ai #gadgetreview,80,Thursday,33919,No,2024-02-04,0.039576365663322184
+1128,Tech,Reel,1156,200,119,29613,26–35,Male,West Bengal,Kolkata,English,#coding #tech,71,Monday,52735,No,2024-07-07,0.049809205416540034
+1129,Meme,Reel,4446,585,937,49107,26–35,Male,Madhya Pradesh,Indore,Hindi,#lol #meme,29,Thursday,58796,Yes,2024-10-19,0.12153053536155742
+1130,Finance,Reel,1550,227,517,38176,19–25,Male,Maharashtra,Pune,English,#finlit #moneymatters,60,Friday,81025,No,2024-11-26,0.06009010896898575
+1131,Food,Reel,2897,535,443,44521,19–25,Female,Uttar Pradesh,Lucknow,Hindi,#delicious #foodporn,29,Thursday,82249,No,2024-06-22,0.08703757777228724
+1132,Finance,Reel,1621,345,431,44953,26–35,Female,Delhi,Delhi,English,#mutualfunds #finlit,70,Wednesday,85273,No,2024-12-02,0.053322358908193
+1133,Music,Reel,911,177,263,13947,19–25,Male,Madhya Pradesh,Bhopal,Bengali,#indie #bollywood,55,Tuesday,24233,Yes,2024-10-31,0.09686670968667097
+1134,Meme,Reel,5810,879,1692,63523,19–25,Female,Karnataka,Bengaluru,Hindi,#desimemes #funny,33,Monday,81802,Yes,2024-07-04,0.13193646395793648
+1135,Travel,Carousel,1420,275,200,18904,19–25,Female,Tamil Nadu,Chennai,Gujarati,#travelindia #wanderlust,94,Wednesday,40720,Yes,2024-02-21,0.10024333474396953
+1136,Fitness,Reel,1363,229,290,28052,26–35,Male,West Bengal,Kolkata,Hindi,#workout #fitindia,56,Tuesday,43694,No,2024-12-20,0.06708969057464709
+1137,Meme,Post,4815,706,872,47421,19–25,Female,Maharashtra,Pune,Hindi,#relatable #desimemes,81,Friday,145737,Yes,2024-05-25,0.13481369013728095
+1138,Meme,Post,3525,619,959,36935,19–25,Male,Telangana,Hyderabad,Bengali,#relatable #funny,69,Saturday,111820,Yes,2024-10-19,0.138161635305266
+1139,Music,Reel,2054,357,620,30428,19–25,Female,Uttar Pradesh,Kanpur,Gujarati,#newmusic #reelsmusic,64,Sunday,47274,Yes,2024-05-08,0.09961219929012752
+1140,Fashion,Reel,4742,877,672,64335,19–25,Male,Uttar Pradesh,Lucknow,English,#style #fashiontrend,71,Thursday,91868,Yes,2024-09-19,0.0977850314758685
+1141,Food,Reel,1594,282,479,35081,36–45,Male,Rajasthan,Udaipur,Gujarati,#foodporn #foodie,58,Thursday,70115,No,2024-09-14,0.06713035546307118
+1142,Travel,Reel,2365,422,249,30423,13–18,Male,Maharashtra,Pune,Gujarati,#incredibleindia #travelindia,65,Tuesday,38229,Yes,2024-01-20,0.09979291983039149
+1143,Travel,Post,2262,292,751,36534,26–35,Male,Rajasthan,Udaipur,Hindi,#wanderlust #roadtrip,48,Wednesday,128408,Yes,2024-04-20,0.09046367767011551
+1144,Meme,Reel,5567,861,2010,66826,26–35,Female,Delhi,Delhi,English,#meme #lol,41,Tuesday,83556,Yes,2024-08-02,0.1262682189566935
+1145,Finance,Reel,4016,631,483,85278,13–18,Female,Madhya Pradesh,Bhopal,Hindi,#savings #investing,32,Saturday,174239,No,2024-03-14,0.060156195032716527
+1146,Travel,Reel,4525,776,967,61212,19–25,Female,Karnataka,Bengaluru,Hindi,#incredibleindia #wanderlust,76,Friday,76831,Yes,2024-10-05,0.10239822257073776
+1147,Fitness,Carousel,1429,182,473,22439,19–25,Female,Rajasthan,Jaipur,Hindi,#gymmotivation #fitindia,47,Saturday,55977,Yes,2024-01-09,0.09287401399349347
+1148,Travel,Reel,1399,173,561,21342,19–25,Male,Madhya Pradesh,Indore,English,#incredibleindia #roadtrip,43,Sunday,32641,Yes,2024-11-25,0.09994377284228283
+1149,Food,Post,1159,248,292,18325,19–25,Female,Karnataka,Bengaluru,English,#foodporn #foodie,40,Wednesday,71624,Yes,2024-04-13,0.09271487039563438
+1150,Fashion,Reel,5677,701,1274,85258,13–18,Female,Uttar Pradesh,Kanpur,Gujarati,#streetstyle #desi,65,Wednesday,132004,Yes,2024-01-19,0.08975110840038472
+1151,Meme,Reel,6652,897,2169,71224,19–25,Male,West Bengal,Howrah,English,#funny #desimemes,91,Thursday,80811,Yes,2024-08-13,0.13644277209929237
+1152,Music,Reel,1586,356,467,31364,36–45,Female,Rajasthan,Udaipur,Bengali,#reelsmusic #indie,72,Sunday,50317,No,2024-02-12,0.07680780512689708
+1153,Meme,Reel,12152,1505,2077,135832,26–35,Male,Uttar Pradesh,Kanpur,English,#meme #funny,62,Saturday,171493,Yes,2024-05-31,0.11583426585782437
+1154,Travel,Reel,3775,804,1109,50456,19–25,Female,West Bengal,Howrah,English,#incredibleindia #desitravel,81,Wednesday,82599,Yes,2024-11-23,0.11273188520691295
+1155,Music,Carousel,1351,214,241,18737,13–18,Female,West Bengal,Kolkata,Gujarati,#newmusic #bollywood,60,Monday,50631,Yes,2024-03-05,0.09638682820088595
+1156,Fashion,Post,1111,168,187,16641,19–25,Female,Madhya Pradesh,Bhopal,Hindi,#desi #fashiontrend,44,Wednesday,65764,Yes,2024-08-15,0.08809566732768463
+1157,Meme,Reel,4484,754,973,46036,19–25,Female,West Bengal,Howrah,English,#meme #lol,72,Saturday,53606,Yes,2024-04-05,0.13491615257624467
+1158,Fitness,Reel,2203,451,539,36127,19–25,Female,Telangana,Hyderabad,English,#fitindia #gymmotivation,82,Saturday,54520,Yes,2024-09-08,0.08838265009549644
+1159,Food,Reel,4408,745,689,69473,13–18,Male,Rajasthan,Jaipur,Telugu,#delicious #desifood,62,Saturday,104233,No,2024-02-03,0.0840902221006722
+1160,Fitness,Reel,6310,1189,1513,107078,19–25,Male,Karnataka,Mysuru,Hindi,#fitness #workout,57,Sunday,167593,Yes,2024-03-12,0.08416294663703094
+1161,Food,Reel,2914,448,1115,52587,19–25,Female,Rajasthan,Jaipur,Hindi,#foodie #desifood,74,Wednesday,91235,Yes,2024-07-22,0.08513510943769373
+1162,Music,Post,1572,248,291,22658,19–25,Female,Madhya Pradesh,Bhopal,English,#indie #music,66,Thursday,82015,Yes,2024-08-26,0.09316797599082002
+1163,Finance,Reel,1095,143,141,29823,26–35,Male,Karnataka,Mysuru,Hindi,#moneymatters #savings,78,Friday,60799,No,2024-03-19,0.046239479596284744
+1164,Travel,Reel,4444,828,1121,77243,36–45,Male,West Bengal,Howrah,Telugu,#incredibleindia #travelindia,57,Saturday,105317,Yes,2024-10-09,0.08276478127467861
+1165,Travel,Reel,3342,717,1030,53033,26–35,Male,Uttar Pradesh,Lucknow,Hindi,#roadtrip #travelindia,32,Tuesday,79203,Yes,2024-12-03,0.09595911979333623
+1166,Finance,Carousel,775,114,141,15194,19–25,Male,Maharashtra,Mumbai,English,#savings #finlit,54,Saturday,52294,No,2024-04-17,0.06778991707252863
+1167,Meme,Reel,1851,234,371,20100,26–35,Female,Uttar Pradesh,Kanpur,Hindi,#funny #desimemes,47,Tuesday,30674,Yes,2024-12-16,0.12218905472636817
+1168,Tech,Reel,1490,170,220,43132,26–35,Male,Rajasthan,Udaipur,Hindi,#gadgetreview #ai,68,Friday,84650,No,2024-03-14,0.04358712788648799
+1169,Travel,Post,2258,315,610,32086,26–35,Female,Gujarat,Ahmedabad,Tamil,#roadtrip #wanderlust,38,Wednesday,108025,Yes,2024-05-03,0.0992021442373621
+1170,Tech,Reel,1711,206,593,39359,19–25,Male,Maharashtra,Pune,Gujarati,#geek #coding,60,Tuesday,71157,No,2024-03-22,0.06377194542544272
+1171,Meme,Carousel,1840,215,259,19352,26–35,Male,Karnataka,Mysuru,Gujarati,#desimemes #lol,71,Wednesday,34512,Yes,2024-09-11,0.11957420421661843
+1172,Fashion,Carousel,2703,438,397,36162,19–25,Male,Tamil Nadu,Coimbatore,English,#fashiontrend #desi,61,Friday,89826,Yes,2024-11-30,0.09783750898733477
+1173,Finance,Reel,1540,204,563,42295,13–18,Male,Gujarat,Ahmedabad,Bengali,#finlit #mutualfunds,76,Wednesday,82282,No,2024-01-24,0.05454545454545454
+1174,Tech,Reel,1327,242,443,31056,19–25,Female,Delhi,Delhi,Hindi,#geek #ai,33,Sunday,48735,No,2024-11-15,0.06478619268418341
+1175,Finance,Reel,1337,174,541,54334,36–45,Female,West Bengal,Howrah,Hindi,#finlit #investing,26,Tuesday,121101,No,2024-11-04,0.03776640777413774
+1176,Fitness,Reel,1377,256,193,25341,13–18,Male,West Bengal,Howrah,Hindi,#workout #fitindia,66,Wednesday,55749,No,2024-11-09,0.07205714060218618
+1177,Travel,Reel,1960,340,339,29334,26–35,Female,Madhya Pradesh,Indore,Hindi,#roadtrip #desitravel,37,Saturday,40938,Yes,2024-10-15,0.08996386445762597
+1178,Travel,Post,1354,213,476,19266,19–25,Male,Gujarat,Surat,Telugu,#wanderlust #desitravel,24,Wednesday,64050,Yes,2024-12-01,0.10604173154780443
+1179,Meme,Post,1511,184,268,13638,19–25,Male,Madhya Pradesh,Indore,English,#lol #desimemes,64,Tuesday,40095,Yes,2024-12-14,0.1439360610060126
+1180,Food,Reel,5901,1099,802,110992,26–35,Male,Maharashtra,Pune,English,#streetfood #foodporn,45,Saturday,169331,No,2024-04-14,0.07029335447599827
+1181,Tech,Post,995,214,295,29942,36–45,Male,Karnataka,Bengaluru,Hindi,#coding #geek,46,Wednesday,125130,No,2024-03-29,0.05023044552802084
+1182,Tech,Reel,4877,877,937,88770,19–25,Female,Madhya Pradesh,Indore,English,#gadgetreview #ai,44,Friday,161205,No,2024-06-01,0.07537456347865269
+1183,Food,Carousel,1094,142,138,16477,19–25,Female,Tamil Nadu,Coimbatore,English,#delicious #desifood,61,Wednesday,49471,No,2024-03-03,0.08338896643806518
+1184,Fitness,Reel,2900,515,540,56601,26–35,Female,West Bengal,Kolkata,English,#gymmotivation #fitness,87,Wednesday,100077,No,2024-08-14,0.06987509054610343
+1185,Finance,Post,631,78,246,15143,19–25,Female,Uttar Pradesh,Kanpur,English,#savings #investing,39,Tuesday,74817,No,2024-01-26,0.06306544277884171
+1186,Finance,Reel,896,129,152,25060,26–35,Male,Delhi,Delhi,English,#mutualfunds #moneymatters,64,Saturday,62665,No,2024-03-11,0.04696727853152434
+1187,Fashion,Reel,1075,196,232,19745,36–45,Female,Rajasthan,Udaipur,Hindi,#fashiontrend #streetstyle,70,Wednesday,35050,No,2024-11-26,0.07612053684477083
+1188,Fashion,Post,2093,367,568,38267,26–35,Male,Uttar Pradesh,Lucknow,Bengali,#style #desi,68,Sunday,139693,No,2024-03-31,0.07912823059032587
+1189,Music,Reel,8259,1566,1081,133210,26–35,Female,Karnataka,Mysuru,Bengali,#music #indie,60,Friday,177357,No,2024-11-04,0.08187073042564372
+1190,Fashion,Carousel,1229,252,309,18878,19–25,Female,Karnataka,Mysuru,English,#ootd #fashiontrend,72,Tuesday,52565,Yes,2024-08-22,0.09481936645831127
+1191,Finance,Post,680,108,221,16619,13–18,Female,Telangana,Hyderabad,English,#mutualfunds #savings,28,Friday,116194,No,2024-06-16,0.060713641013298035
+1192,Fashion,Post,760,106,90,10321,19–25,Male,Rajasthan,Udaipur,Gujarati,#ootd #fashiontrend,60,Thursday,33630,Yes,2024-04-30,0.09262668346090495
+1193,Tech,Reel,1802,245,475,36047,19–25,Male,Telangana,Hyderabad,Hindi,#tech #geek,47,Thursday,76580,No,2024-06-06,0.06996421338807668
+1194,Food,Post,2023,406,658,48813,36–45,Female,Delhi,Delhi,Hindi,#streetfood #desifood,49,Tuesday,179953,No,2024-09-01,0.06324134964046463
+1195,Food,Post,965,184,160,18204,26–35,Female,Uttar Pradesh,Kanpur,Tamil,#streetfood #desifood,61,Saturday,60295,No,2024-11-01,0.07190727312678533
+1196,Music,Reel,2944,587,505,40506,19–25,Female,Delhi,Delhi,English,#reelsmusic #newmusic,54,Friday,62603,Yes,2024-10-01,0.09963955957142152
+1197,Food,Reel,3785,521,1462,67551,19–25,Male,Tamil Nadu,Coimbatore,English,#desifood #foodporn,25,Sunday,113502,Yes,2024-01-29,0.08538733697502628
+1198,Tech,Reel,3584,627,744,70803,19–25,Male,Uttar Pradesh,Kanpur,Hindi,#ai #tech,11,Thursday,126727,No,2024-05-10,0.06998291032865839
+1199,Meme,Post,4897,532,727,44590,19–25,Male,Gujarat,Surat,Tamil,#lol #meme,39,Monday,142188,Yes,2024-08-29,0.1380578605068401
+1200,Fashion,Reel,2356,433,337,39550,26–35,Female,West Bengal,Howrah,Hindi,#desi #streetstyle,58,Monday,50298,No,2024-12-15,0.07903919089759798
+1201,Music,Carousel,2666,409,342,31938,13–18,Female,Delhi,Delhi,Gujarati,#bollywood #newmusic,54,Saturday,80037,Yes,2024-04-24,0.1069885402968251
+1202,Meme,Post,4657,824,1088,55584,36–45,Female,Uttar Pradesh,Kanpur,Hindi,#relatable #lol,37,Thursday,141962,Yes,2024-06-26,0.11818149107656879
+1203,Food,Reel,2645,456,288,48646,26–35,Male,Maharashtra,Nagpur,Hindi,#foodie #streetfood,59,Tuesday,87691,No,2024-02-04,0.06966657073551782
+1204,Fashion,Reel,8709,1578,2172,132861,19–25,Male,Tamil Nadu,Chennai,Hindi,#style #streetstyle,69,Sunday,192572,Yes,2024-01-29,0.09377469686363944
+1205,Fashion,Carousel,3114,356,561,43117,19–25,Female,Madhya Pradesh,Indore,English,#style #streetstyle,75,Thursday,104656,Yes,2024-06-02,0.09348980680474059
+1206,Travel,Reel,3355,608,767,47534,19–25,Male,Gujarat,Surat,English,#incredibleindia #desitravel,33,Sunday,65917,Yes,2024-09-25,0.09950772078932975
+1207,Travel,Reel,1509,187,510,22791,13–18,Female,Karnataka,Mysuru,English,#travelindia #incredibleindia,35,Sunday,40342,Yes,2024-12-28,0.09679259356763635
+1208,Fashion,Reel,8709,1729,1881,142328,13–18,Female,Gujarat,Ahmedabad,Hindi,#fashiontrend #style,88,Wednesday,195870,Yes,2024-11-27,0.08655359451408015
+1209,Fashion,Reel,858,136,171,13241,19–25,Male,Maharashtra,Pune,Hindi,#streetstyle #ootd,30,Sunday,16323,Yes,2024-02-07,0.08798429121667548
+1210,Food,Post,2564,262,407,44316,26–35,Male,Rajasthan,Jaipur,Bengali,#delicious #desifood,67,Monday,167805,No,2024-04-18,0.07295333513855042
+1211,Music,Carousel,2872,633,854,45641,13–18,Female,Tamil Nadu,Chennai,Hindi,#newmusic #indie,54,Sunday,115307,Yes,2024-05-24,0.09550623343046821
+1212,Travel,Reel,2176,318,648,32553,19–25,Female,West Bengal,Howrah,Hindi,#desitravel #incredibleindia,53,Tuesday,46519,Yes,2024-07-08,0.09651952201026019
+1213,Travel,Reel,4786,626,908,66819,26–35,Male,Maharashtra,Pune,Hindi,#roadtrip #desitravel,31,Wednesday,81465,Yes,2024-03-19,0.09458387584369715
+1214,Food,Reel,1413,243,431,23788,19–25,Male,Rajasthan,Udaipur,English,#foodporn #desifood,40,Thursday,40558,Yes,2024-03-27,0.08773331091306541
+1215,Meme,Reel,4283,613,496,44191,13–18,Female,Karnataka,Bengaluru,Hindi,#meme #lol,61,Sunday,50979,Yes,2024-01-04,0.12201579507139462
+1216,Tech,Post,1112,171,120,21387,19–25,Male,Maharashtra,Mumbai,Hindi,#ai #tech,48,Friday,83645,No,2024-11-22,0.0656005984944125
+1217,Finance,Reel,1520,222,308,36293,19–25,Female,Maharashtra,Mumbai,Hindi,#mutualfunds #moneymatters,45,Monday,75306,No,2024-09-28,0.056484721571652935
+1218,Meme,Reel,2754,390,417,27105,19–25,Female,Karnataka,Bengaluru,Bengali,#lol #relatable,68,Tuesday,34671,Yes,2024-04-08,0.13137797454344216
+1219,Finance,Reel,991,123,230,24087,19–25,Female,Delhi,Delhi,Gujarati,#mutualfunds #investing,87,Saturday,48820,No,2024-04-25,0.05579773321708806
+1220,Travel,Post,2163,413,734,33417,13–18,Male,Delhi,Delhi,Hindi,#roadtrip #desitravel,53,Monday,106965,Yes,2024-11-22,0.09905138103360565
+1221,Fashion,Reel,7162,1112,1416,105084,19–25,Female,West Bengal,Kolkata,Bengali,#ootd #style,34,Tuesday,130395,Yes,2024-12-20,0.09221194472993034
+1222,Music,Reel,2702,535,348,34684,13–18,Male,Telangana,Hyderabad,English,#indie #music,46,Tuesday,45152,Yes,2024-10-27,0.10336178064813747
+1223,Fashion,Post,1702,366,501,32901,26–35,Male,Telangana,Hyderabad,Hindi,#streetstyle #desi,51,Saturday,102887,No,2024-10-03,0.07808273304762774
+1224,Travel,Post,888,156,301,13905,13–18,Male,Uttar Pradesh,Kanpur,English,#desitravel #travelindia,36,Sunday,51585,Yes,2024-02-08,0.09672779575692197
+1225,Travel,Post,1348,189,310,21315,36–45,Female,West Bengal,Kolkata,Hindi,#desitravel #roadtrip,67,Tuesday,84142,Yes,2024-07-01,0.08665259207131128
+1226,Fitness,Reel,5413,633,1475,80566,19–25,Female,Delhi,Delhi,Telugu,#fitness #fitindia,61,Wednesday,152756,Yes,2024-03-19,0.09335203435692475
+1227,Travel,Post,2262,390,675,30902,19–25,Female,West Bengal,Howrah,English,#wanderlust #incredibleindia,41,Thursday,102231,Yes,2024-07-03,0.10766293443790045
+1228,Meme,Reel,4949,895,758,52269,13–18,Female,Rajasthan,Udaipur,English,#meme #funny,73,Friday,68409,Yes,2024-02-17,0.126308136754099
+1229,Fitness,Post,508,86,105,9192,26–35,Male,Telangana,Hyderabad,Hindi,#fitness #workout,57,Friday,37972,No,2024-09-23,0.0760443864229765
+1230,Food,Reel,2952,498,398,47714,13–18,Female,Telangana,Hyderabad,English,#streetfood #foodporn,52,Wednesday,82061,No,2024-08-03,0.08064718950412876
+1231,Travel,Post,806,126,205,11867,19–25,Male,Rajasthan,Jaipur,Hindi,#travelindia #incredibleindia,62,Monday,45633,Yes,2024-07-21,0.09581191539563495
+1232,Travel,Reel,5968,1043,461,83052,26–35,Female,Rajasthan,Udaipur,Hindi,#roadtrip #travelindia,67,Wednesday,92332,No,2024-06-13,0.08996773106005876
+1233,Fitness,Post,1328,232,143,19012,19–25,Male,Gujarat,Surat,English,#health #workout,50,Wednesday,76810,No,2024-07-11,0.08957500525983589
+1234,Travel,Post,1136,216,329,16151,19–25,Male,Madhya Pradesh,Bhopal,Hindi,#roadtrip #wanderlust,43,Saturday,48978,Yes,2024-08-24,0.10408024270942975
+1235,Music,Reel,2970,622,843,49044,26–35,Male,Gujarat,Surat,English,#indie #newmusic,62,Wednesday,74377,Yes,2024-12-03,0.09042900252834189
+1236,Food,Reel,2907,495,897,46758,19–25,Female,Madhya Pradesh,Indore,Hindi,#desifood #foodporn,63,Friday,72040,Yes,2024-01-19,0.09194148594892852
+1237,Meme,Reel,2402,328,945,31431,26–35,Male,Delhi,Delhi,Hindi,#funny #relatable,52,Saturday,38597,Yes,2024-11-09,0.11692278323947695
+1238,Fashion,Carousel,1701,281,460,30671,26–35,Female,West Bengal,Howrah,English,#ootd #fashiontrend,62,Tuesday,75658,No,2024-09-18,0.07961918424570441
+1239,Meme,Reel,2916,492,518,34458,26–35,Male,Rajasthan,Udaipur,Hindi,#lol #relatable,63,Wednesday,41622,Yes,2024-01-13,0.1139358059086424
+1240,Tech,Reel,1456,176,194,39922,36–45,Male,Delhi,Delhi,English,#ai #coding,49,Sunday,64339,No,2024-04-15,0.045739191423275385
+1241,Fitness,Reel,1669,344,285,29448,13–18,Female,West Bengal,Kolkata,English,#fitness #fitindia,57,Sunday,50612,No,2024-06-24,0.0780358598207009
+1242,Finance,Post,1003,151,223,21273,19–25,Male,Uttar Pradesh,Lucknow,Hindi,#finlit #mutualfunds,32,Thursday,95050,No,2024-04-28,0.0647299393597518
+1243,Meme,Reel,2643,448,324,26443,19–25,Female,Gujarat,Ahmedabad,Tamil,#relatable #desimemes,27,Friday,32204,Yes,2024-08-07,0.12914570963960217
+1244,Travel,Post,858,111,207,11501,19–25,Male,Madhya Pradesh,Bhopal,Telugu,#roadtrip #travelindia,60,Wednesday,51745,Yes,2024-06-15,0.10225197808886184
+1245,Food,Reel,2331,451,465,45995,26–35,Female,Uttar Pradesh,Kanpur,Hindi,#desifood #foodporn,40,Friday,72461,No,2024-02-28,0.07059462985107078
+1246,Travel,Post,1305,194,218,19568,26–35,Female,Madhya Pradesh,Bhopal,Hindi,#incredibleindia #wanderlust,41,Tuesday,71942,No,2024-06-05,0.08774529844644317
+1247,Fashion,Reel,1355,254,121,17771,13–18,Female,Gujarat,Ahmedabad,Hindi,#desi #style,51,Thursday,32107,Yes,2024-11-21,0.09734961454054358
+1248,Fitness,Carousel,806,162,204,18914,36–45,Male,Uttar Pradesh,Lucknow,Hindi,#workout #fitindia,82,Wednesday,48950,No,2024-08-18,0.061964682245955374
+1249,Finance,Carousel,2286,377,404,70188,36–45,Female,Karnataka,Bengaluru,Telugu,#savings #mutualfunds,59,Thursday,266834,No,2024-12-16,0.04369692824984328
+1250,Tech,Post,758,133,152,15509,19–25,Male,Delhi,Delhi,Telugu,#gadgetreview #ai,44,Monday,74548,No,2024-05-20,0.0672512734541234
+1251,Food,Reel,1594,304,372,35891,26–35,Female,Uttar Pradesh,Lucknow,Hindi,#delicious #desifood,40,Friday,58735,No,2024-01-22,0.06324705357889164
+1252,Meme,Reel,3356,396,1114,34535,19–25,Female,Delhi,Delhi,English,#meme #desimemes,65,Wednesday,39020,Yes,2024-06-27,0.14090053568843203
+1253,Meme,Reel,7933,1031,2688,103215,26–35,Male,Tamil Nadu,Chennai,Telugu,#lol #funny,77,Sunday,132936,Yes,2024-12-29,0.11289056823136172
+1254,Finance,Reel,2550,574,762,82213,26–35,Male,Tamil Nadu,Chennai,Hindi,#savings #finlit,87,Friday,162253,No,2024-10-02,0.0472674637831
+1255,Food,Carousel,1195,214,212,19011,19–25,Female,Uttar Pradesh,Lucknow,English,#foodporn #foodie,59,Wednesday,49706,No,2024-12-01,0.08526642470148861
+1256,Fashion,Carousel,3166,384,462,43059,19–25,Female,Tamil Nadu,Coimbatore,Hindi,#streetstyle #fashiontrend,42,Saturday,101010,Yes,2024-07-31,0.09317448152534893
+1257,Travel,Reel,1793,219,254,22598,26–35,Male,Gujarat,Surat,Hindi,#incredibleindia #desitravel,38,Thursday,39070,Yes,2024-06-16,0.10027436056288166
+1258,Fitness,Carousel,1080,213,266,21793,26–35,Male,Rajasthan,Udaipur,Bengali,#fitindia #health,67,Tuesday,64039,No,2024-08-07,0.07153673197815813
+1259,Meme,Reel,5932,1001,709,57138,19–25,Female,West Bengal,Kolkata,Hindi,#desimemes #funny,79,Saturday,66153,Yes,2024-01-25,0.13374636844131751
+1260,Fashion,Reel,5180,945,369,80271,26–35,Male,Delhi,Delhi,Hindi,#ootd #desi,35,Tuesday,108850,No,2024-12-18,0.08090094803851952
+1261,Music,Carousel,2363,452,441,33454,19–25,Female,Delhi,Delhi,English,#indie #newmusic,63,Monday,92949,Yes,2024-07-21,0.09732767382076882
+1262,Finance,Post,660,113,178,20600,26–35,Female,Delhi,Delhi,English,#mutualfunds #moneymatters,94,Tuesday,88018,No,2024-10-30,0.04616504854368932
+1263,Food,Post,1737,289,552,29825,13–18,Female,Delhi,Delhi,Hindi,#foodporn #foodie,65,Tuesday,114921,Yes,2024-07-15,0.08643755238893545
+1264,Fashion,Post,1036,185,192,16231,13–18,Female,Telangana,Hyderabad,Hindi,#style #streetstyle,63,Monday,64510,Yes,2024-09-28,0.08705563428008133
+1265,Fitness,Reel,1491,163,380,22362,19–25,Female,Tamil Nadu,Chennai,Bengali,#fitindia #health,45,Sunday,35684,Yes,2024-04-21,0.09095787496646096
+1266,Fashion,Reel,1780,230,537,32091,26–35,Female,West Bengal,Howrah,English,#style #streetstyle,61,Wednesday,45663,Yes,2024-11-26,0.07936804711601383
+1267,Fashion,Reel,4973,771,608,71676,26–35,Female,Maharashtra,Nagpur,Bengali,#style #streetstyle,49,Saturday,112806,No,2024-07-19,0.08862101679781238
+1268,Travel,Reel,1172,131,222,18523,26–35,Male,Rajasthan,Udaipur,English,#desitravel #wanderlust,73,Friday,31225,No,2024-01-07,0.08233007612157858
+1269,Music,Carousel,1724,279,337,25390,13–18,Female,West Bengal,Kolkata,Tamil,#music #reelsmusic,57,Friday,52516,Yes,2024-02-04,0.09216226860968886
+1270,Fashion,Reel,10309,2056,2566,186364,36–45,Female,Uttar Pradesh,Kanpur,Hindi,#streetstyle #desi,63,Thursday,251928,No,2024-12-25,0.08011740464896654
+1271,Tech,Reel,1189,200,160,24162,19–25,Male,Telangana,Hyderabad,English,#geek #gadgetreview,48,Sunday,44760,No,2024-03-20,0.06410893137985266
+1272,Fitness,Reel,2387,376,651,53104,26–35,Male,Telangana,Hyderabad,Tamil,#workout #fitness,52,Tuesday,77114,No,2024-02-14,0.06428894245254595
+1273,Music,Reel,3358,610,231,45370,26–35,Male,Telangana,Hyderabad,English,#newmusic #music,64,Tuesday,69591,No,2024-09-11,0.09255014326647565
+1274,Music,Reel,1882,306,631,30947,26–35,Female,Karnataka,Mysuru,English,#indie #music,63,Sunday,39556,Yes,2024-01-16,0.09109122047371312
+1275,Travel,Reel,3620,562,1161,46700,19–25,Female,Madhya Pradesh,Bhopal,Hindi,#roadtrip #incredibleindia,78,Monday,58493,Yes,2024-09-12,0.11441113490364026
+1276,Meme,Reel,5178,827,1512,55026,19–25,Male,Madhya Pradesh,Bhopal,English,#lol #meme,52,Monday,79581,Yes,2024-01-07,0.13660814887507725
+1277,Food,Reel,2997,383,1094,56533,19–25,Male,Karnataka,Bengaluru,Hindi,#foodporn #streetfood,11,Wednesday,99524,Yes,2024-05-07,0.07913961756849981
+1278,Tech,Post,1067,127,202,19053,19–25,Male,Madhya Pradesh,Indore,English,#tech #gadgetreview,48,Tuesday,71933,No,2024-09-21,0.0732693014223482
+1279,Music,Carousel,1248,133,193,15933,13–18,Female,Telangana,Hyderabad,English,#reelsmusic #bollywood,73,Monday,40173,Yes,2024-07-07,0.09878867758739722
+1280,Food,Reel,2563,317,382,40477,19–25,Male,Rajasthan,Udaipur,Hindi,#foodporn #streetfood,42,Saturday,68865,No,2024-10-06,0.080588976455765
+1281,Meme,Reel,8864,1533,3038,97740,13–18,Female,Maharashtra,Mumbai,Hindi,#meme #funny,50,Monday,126519,Yes,2024-12-02,0.13745651729077143
+1282,Travel,Post,395,76,134,5575,19–25,Male,Uttar Pradesh,Lucknow,Hindi,#wanderlust #travelindia,50,Saturday,17076,Yes,2024-05-23,0.10852017937219731
+1283,Fashion,Carousel,1689,330,205,30821,26–35,Female,West Bengal,Howrah,Gujarati,#ootd #streetstyle,47,Friday,76129,No,2024-03-09,0.07215859316699653
+1284,Finance,Reel,2186,449,404,49442,19–25,Male,Gujarat,Ahmedabad,English,#finlit #savings,34,Sunday,117778,No,2024-07-20,0.06146596011488208
+1285,Meme,Post,1106,169,148,10842,19–25,Female,Tamil Nadu,Chennai,Gujarati,#relatable #meme,42,Tuesday,27748,Yes,2024-02-24,0.1312488470761852
+1286,Food,Reel,1380,270,441,24000,19–25,Female,Tamil Nadu,Coimbatore,English,#delicious #foodie,65,Monday,39755,Yes,2024-03-21,0.087125
+1287,Meme,Reel,2916,631,775,37708,26–35,Male,Tamil Nadu,Coimbatore,English,#relatable #funny,11,Thursday,44508,Yes,2024-09-19,0.11461758777978148
+1288,Fashion,Reel,3485,550,627,68387,26–35,Male,Maharashtra,Pune,Bengali,#streetstyle #style,39,Monday,95028,No,2024-08-24,0.06817085118516678
+1289,Fashion,Post,1105,227,349,18880,13–18,Male,Tamil Nadu,Chennai,English,#desi #fashiontrend,75,Saturday,74048,Yes,2024-11-18,0.08903601694915254
+1290,Music,Reel,2245,342,354,30139,19–25,Male,Maharashtra,Mumbai,English,#bollywood #newmusic,40,Monday,49633,Yes,2024-06-18,0.09758120707389097
+1291,Fashion,Carousel,2352,395,202,33315,13–18,Female,Gujarat,Surat,English,#desi #style,31,Wednesday,88773,No,2024-04-19,0.08851868527690229
+1292,Music,Reel,5367,1015,1679,81351,19–25,Male,Maharashtra,Nagpur,Hindi,#newmusic #indie,102,Thursday,124227,Yes,2024-07-29,0.0990891322786444
+1293,Music,Reel,2759,539,683,41663,13–18,Female,Karnataka,Mysuru,English,#reelsmusic #newmusic,33,Saturday,56623,Yes,2024-10-05,0.09555240861195785
+1294,Meme,Carousel,11326,1687,1374,122172,26–35,Female,Rajasthan,Udaipur,English,#lol #funny,74,Thursday,225027,Yes,2024-05-18,0.11776020692138951
+1295,Food,Reel,3420,630,343,53721,19–25,Female,Maharashtra,Pune,Hindi,#desifood #streetfood,70,Tuesday,97815,No,2024-02-21,0.08177435267400085
+1296,Food,Reel,1978,340,445,34444,19–25,Male,Tamil Nadu,Coimbatore,Hindi,#streetfood #desifood,61,Tuesday,59822,No,2024-10-30,0.0802171640924399
+1297,Travel,Post,2119,336,202,25403,19–25,Male,West Bengal,Kolkata,Hindi,#travelindia #desitravel,61,Friday,74200,Yes,2024-06-07,0.10459394559697674
+1298,Food,Reel,1289,154,469,24189,13–18,Male,Maharashtra,Nagpur,Hindi,#delicious #streetfood,69,Sunday,38660,Yes,2024-03-07,0.07904419364173798
+1299,Travel,Reel,8310,1647,2598,135158,26–35,Female,Maharashtra,Mumbai,English,#travelindia #wanderlust,59,Sunday,149108,Yes,2024-09-26,0.0928912827949511
+1300,Meme,Carousel,4378,590,819,42606,19–25,Female,Madhya Pradesh,Bhopal,English,#funny #relatable,74,Tuesday,89598,Yes,2024-08-11,0.13582594000844952

@@ -1,0 +1,12 @@
+Instagram Virality – India: Key Insights
+
+1) Age segment **19–25** consistently shows the highest average engagement rate.
+2) **Reels** outperform static posts; short-form content drives reach.
+3) Categories with strongest engagement: **Meme**, **Travel**, **Fashion**.
+4) **Hindi** and **Tamil** posts often have higher reach than English-only content.
+5) Top geographies by engagement: **Maharashtra**, **Delhi**, **Karnataka**.
+6) Captions between **40–70 characters** and **2–4 hashtags** trend better in this dataset.
+7) Peak window: **Friday–Sunday, 6–9 PM** (based on Post_Day patterns).
+
+Notes:
+- Insights are directional and derived from a synthetic dataset designed to mimic Indian Instagram trends.
